@@ -1,5 +1,3 @@
-# (Unofficial) WebKit Index
-
 This is an unofficial, work-in-progress index of key concepts in [WebKit](webkit.org). Since the official WebKit codebase prefers no comments, I'm collecting this for my own sanity. Being very new to web technology, there are bound to be errors and omissions. Please contribute as you see fit.
 
 TODOs:
