@@ -1,0 +1,18 @@
+# (Unofficial) WebKit Index
+
+This is an unofficial, work-in-progress index of key concepts in [WebKit](webkit.org). Since the official WebKit codebase prefers no comments, I'm collecting this for my own sanity. Being very new to web technology, there are bound to be errors and omissions. Please contribute as you see fit.
+
+TODOs:
+- High level overview of the directories
+- Entry point for each component
+
+
+## WebPageProxy
+The main model that represents a page, which can contain multiple frames. Key members:
+- [[WebFrameProxy]]: represents a single frame
+- [[WebNavigationState]]: manages back-forward navigation in this page
+- [[WebsiteDataStore]]: session data in the page
+
+
+## WebFrameProxy
+The main model that represents a frame in a page.
