@@ -9,9 +9,9 @@ TODOs:
 
 ## WebPageProxy
 The main model that represents a page, which can contain multiple frames. Key members:
-- [[WebFrameProxy]]: represents a single frame
-- [[WebNavigationState]]: manages back-forward navigation in this page
-- [[WebsiteDataStore]]: session data in the page
+- [WebFrameProxy](#webframeproxy): represents a single frame
+- [WebNavigationState](#webnavigationstate): manages back-forward navigation in this page
+- [WebsiteDataStore](#websitedatastore): session data in the page
 
 
 ## WebFrameProxy
